@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maryland Tourism Economy Explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f3;color:#172e2b;font:16px system-ui,sans-serif}header{background:#143530;color:#fff;padding:45px max(5vw,20px) 36px;border-bottom:5px solid #dca64b}header p{color:#dcdfce}h1{font:clamp(33px,5vw,60px)/1.05 Georgia,serif;margin:10px 0}main{max-width:1250px;margin:auto;padding:25px 20px}label{display:grid;gap:6px;font-weight:650}select{font:inherit;padding:9px;border:1px solid #9aa9a3;border-radius:6px;background:white;color:inherit}.controls,.cards{display:flex;flex-wrap:wrap;gap:14px}.cards{margin:22px 0}.card{background:white;border:1px solid #d6dfd9;border-radius:10px;padding:16px;flex:1 1 155px}.card strong{display:block;font-size:25px;margin-top:6px}.table{overflow:auto;background:white;border:1px solid #d6dfd9;border-radius:10px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{padding:10px 14px;border-bottom:1px solid #e3eae4;text-align:right}th:first-child,td:first-child{text-align:left}thead{background:#e7eee8}tbody tr.selected{background:#fff3d7}meter{width:85px;vertical-align:middle;margin-right:8px}footer{margin-top:22px;color:#405b54;font-size:.9rem}a{color:#14594b}
+</style>
+<header><small>MARYLAND · 2025 ANNUAL DATA</small><h1>Tourism Economy Explorer</h1><p>Private-sector establishments, jobs and wages across 20 Maryland jurisdictions.</p></header>
+<main><div class="controls"><label>Industry<select id="industry"><option value="721">Accommodation</option><option value="722">Food services and drinking places</option><option value="71">Arts, entertainment, and recreation</option><option value="10">All private industries</option></select></label><label>Jurisdiction<select id="area"></select></label><label>Rank by<select id="rank"></select></label></div>
+<h2 id="profile"></h2><div class="cards" id="cards" aria-live="polite"></div>
+<h2>Compare jurisdictions</h2><div class="table" tabindex="0" aria-label="Jurisdiction rankings"><table><thead><tr id="columns"></tr></thead><tbody id="results"></tbody></table></div>
+<footer><p>Employment is the annual average number of covered jobs by workplace. Establishments are the annual average of quarterly counts. Job share divides industry employment by all private QCEW employment in the same jurisdiction.</p><p>BLS withheld industry employment and wages for Caroline, Dorchester, Kent and Somerset.</p><p><a href="https://www.bls.gov/cew/downloadable-data-files.htm">Source: U.S. Bureau of Labor Statistics, Quarterly Census of Employment and Wages</a></p></footer></main>
+<script>
+const data = {"Allegany":{"10":[1479,20597,1011389952,944],"71":[21,249,4300948,332],"721":[21,620,21969379,681],"722":[131,2585,55968460,416]},"Anne Arundel":{"10":[15836,242459,19537743686,1550],"71":[335,4625,175581779,730],"721":[88,4161,189384143,875],"722":[1169,26122,757108354,557]},"Baltimore County":{"10":[23466,314912,22683447946,1385],"71":[390,6142,583646249,1827],"721":[76,1679,76981186,882],"722":[1686,25907,737010223,547]},"Calvert":{"10":[1986,17658,1056302499,1150],"71":[33,288,10829266,722],"721":[8,152,4810297,609],"722":[162,2834,72101363,489]},"Carroll":{"10":[4569,50628,2914663547,1107],"71":[73,1063,21898258,396],"721":[11,240,6610738,530],"722":[274,5432,137567086,487]},"Cecil":{"10":[1965,28990,1723211651,1143],"71":[66,1944,63555537,629],"721":[22,240,7655137,612],"722":[151,3077,76533894,478]},"Charles":{"10":[3165,31723,1710770324,1037],"71":[56,428,8588268,386],"721":[24,356,10808239,584],"722":[261,5205,134997707,499]},"Frederick":{"10":[7265,88675,6032232395,1308],"71":[114,1756,44343287,486],"721":[37,608,25229490,798],"722":[494,9777,268666529,528]},"Garrett":{"10":[1135,10369,510257495,946],"71":[29,442,13975933,608],"721":[12,84,2285753,526],"722":[78,1400,37050418,509]},"Harford":{"10":[6231,75250,4633224354,1184],"71":[104,1798,41749967,447],"721":[41,502,14572246,558],"722":[391,7774,197079834,488]},"Howard":{"10":[11480,154406,14030001782,1747],"71":[178,3424,111020200,624],"721":[44,796,31088092,751],"722":[651,12078,342832865,546]},"Montgomery":{"10":[36232,364761,33399635705,1761],"71":[513,8368,322777199,742],"721":[110,2524,164772967,1255],"722":[1958,29815,1000946370,646]},"Prince George’s":{"10":[18498,230342,15241111851,1272],"71":[240,4141,140653204,653],"721":[99,6530,372261224,1096],"722":[1499,23840,670729698,541]},"Queen Anne’s":{"10":[1548,13501,750599486,1069],"71":[34,475,13273801,538],"721":[4,101,3705552,707],"722":[95,2491,71147316,549]},"St. Mary’s":{"10":[2124,32304,2462706859,1466],"71":[30,235,6470129,530],"721":[14,272,8504565,602],"722":[179,3492,84947728,468]},"Talbot":{"10":[1526,16337,943239269,1110],"71":[40,615,27053809,846],"721":[21,518,20936680,778],"722":[114,1984,57914224,561]},"Washington":{"10":[3626,57200,3307414901,1112],"71":[64,963,24550294,490],"721":[34,578,14142422,470],"722":[309,4539,116029681,492]},"Wicomico":{"10":[2610,37838,2230650509,1134],"71":[34,516,9181627,342],"721":[26,303,8274198,524],"722":[202,4277,103130200,464]},"Worcester":{"10":[2438,22604,998857063,850],"71":[76,1189,44712340,723],"721":[106,2263,89747150,763],"722":[401,6089,194379863,614]},"Baltimore City":{"10":[14895,269150,23302365545,1665],"71":[290,6127,394587685,1238],"721":[68,2437,126094514,995],"722":[1501,17872,574612729,618]}};
+const metrics = ['Establishments','Average jobs','Annual payroll','Average weekly wage','Share of private jobs'];
+const area = document.getElementById('area');
+const industry = document.getElementById('industry');
+const rank = document.getElementById('rank');
+for (const name of Object.keys(data).sort()) area.add(new Option(name));
+area.value = 'Worcester';
+metrics.forEach((name,index) => rank.add(new Option(name,index)));
+rank.value = '1';
+const integer = new Intl.NumberFormat('en-US');
+const dollars = new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
+const percent = new Intl.NumberFormat('en-US',{style:'percent',maximumFractionDigits:2});
+const format = (value,index) => (index === 4 ? percent : index >= 2 ? dollars : integer).format(value);
+document.getElementById('columns').innerHTML = ['Jurisdiction',...metrics].map(label => '<th scope="col">'+label+'</th>').join('');
+function render() {
+  const index = Number(rank.value);
+  const values = record => [...record[industry.value],record[industry.value][1]/record[10][1]];
+  document.getElementById('profile').textContent = area.value + ' · ' + industry.selectedOptions[0].text;
+  document.getElementById('cards').innerHTML = values(data[area.value]).map((value,i) => '<div class="card">'+metrics[i]+'<strong>'+format(value,i)+'</strong></div>').join('');
+  const rows = Object.entries(data).map(([name,record]) => [name,values(record)]);
+  rows.sort((a,b) => b[1][index]-a[1][index] || a[0].localeCompare(b[0]));
+  const max = rows[0][1][index] || 1;
+  document.getElementById('results').innerHTML = rows.map(([name,values]) => '<tr class="'+(name===area.value?'selected':'')+'"><th scope="row">'+name+'</th>'+values.map((value,i)=>'<td>'+(i===index?'<meter aria-hidden="true" min="0" max="'+max+'" value="'+value+'"></meter>':'')+format(value,i)+'</td>').join('')+'</tr>').join('');
+}
+for (const control of [area,industry,rank]) control.addEventListener('change',render);
+render();
+</script></html>

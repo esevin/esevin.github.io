@@ -1,0 +1,98 @@
+raw_code,clean_code,review_note
+stakeholder communication,stakeholder communication,Review: edit clean_code to merge only confirmed equivalents
+sales,sales,Review: edit clean_code to merge only confirmed equivalents
+leadership,leadership,Review: edit clean_code to merge only confirmed equivalents
+strategy,strategy,Review: edit clean_code to merge only confirmed equivalents
+other,other,Review: edit clean_code to merge only confirmed equivalents
+representation,representation,Review: edit clean_code to merge only confirmed equivalents
+research,research,Review: edit clean_code to merge only confirmed equivalents
+media relations,media relations,Review: edit clean_code to merge only confirmed equivalents
+measurement,measurement,Review: edit clean_code to merge only confirmed equivalents
+team management,team management,Review: edit clean_code to merge only confirmed equivalents
+human resource development,human resource development,Review: edit clean_code to merge only confirmed equivalents
+marketing,marketing,Review: edit clean_code to merge only confirmed equivalents
+budget management,budget management,Review: edit clean_code to merge only confirmed equivalents
+bureaucratic,bureaucratic,Review: edit clean_code to merge only confirmed equivalents
+digital marketing,digital marketing,Review: edit clean_code to merge only confirmed equivalents
+irrelevant,irrelevant,Review: edit clean_code to merge only confirmed equivalents
+logistics,logistics,Review: edit clean_code to merge only confirmed equivalents
+vendor management,vendor management,Review: edit clean_code to merge only confirmed equivalents
+public administration,public administration,Review: edit clean_code to merge only confirmed equivalents
+sales - convention,sales - convention,Review: edit clean_code to merge only confirmed equivalents
+HID,hid,Review: edit clean_code to merge only confirmed equivalents
+client communication,client communication,Review: edit clean_code to merge only confirmed equivalents
+crisis communication,crisis communication,Review: edit clean_code to merge only confirmed equivalents
+industry events,industry events,Review: edit clean_code to merge only confirmed equivalents
+market research,market research,Review: edit clean_code to merge only confirmed equivalents
+reporting,reporting,Review: edit clean_code to merge only confirmed equivalents
+business development,business development,Review: edit clean_code to merge only confirmed equivalents
+convention sales,convention sales,Review: edit clean_code to merge only confirmed equivalents
+customer service,customer service,Review: edit clean_code to merge only confirmed equivalents
+leader,leader,Review: edit clean_code to merge only confirmed equivalents
+management,management,Review: edit clean_code to merge only confirmed equivalents
+marketing documents,marketing documents,Review: edit clean_code to merge only confirmed equivalents
+marketing materials,marketing materials,Review: edit clean_code to merge only confirmed equivalents
+procurement,procurement,Review: edit clean_code to merge only confirmed equivalents
+program management,program management,Review: edit clean_code to merge only confirmed equivalents
+sales - MICE,sales - mice,Review: edit clean_code to merge only confirmed equivalents
+sales relationship,sales relationship,Review: edit clean_code to merge only confirmed equivalents
+"stakeholder communication -- here who might be important, too.","stakeholder communication -- here who might be important, too.",Review: edit clean_code to merge only confirmed equivalents
+story telling,story telling,Review: edit clean_code to merge only confirmed equivalents
+BDI,bdi,Review: edit clean_code to merge only confirmed equivalents
+SMERF,smerf,Review: edit clean_code to merge only confirmed equivalents
+bids,bids,Review: edit clean_code to merge only confirmed equivalents
+blogs,blogs,Review: edit clean_code to merge only confirmed equivalents
+branding,branding,Review: edit clean_code to merge only confirmed equivalents
+brochures,brochures,Review: edit clean_code to merge only confirmed equivalents
+budget,budget,Review: edit clean_code to merge only confirmed equivalents
+"business development - I wanna say I kept calling these sales or strategy, sometimes research","business development - i wanna say i kept calling these sales or strategy, sometimes research",Review: edit clean_code to merge only confirmed equivalents
+capacity development,capacity development,Review: edit clean_code to merge only confirmed equivalents
+client,client,Review: edit clean_code to merge only confirmed equivalents
+communication,communication,Review: edit clean_code to merge only confirmed equivalents
+communication campaigns,communication campaigns,Review: edit clean_code to merge only confirmed equivalents
+compliance / public affairs / admonistration,compliance / public affairs / admonistration,Review: edit clean_code to merge only confirmed equivalents
+contracts vendor management,contracts vendor management,Review: edit clean_code to merge only confirmed equivalents
+conventions,conventions,Review: edit clean_code to merge only confirmed equivalents
+crisis,crisis,Review: edit clean_code to merge only confirmed equivalents
+"customer service --- do I need details here, this one is like concierge.","customer service --- do i need details here, this one is like concierge.",Review: edit clean_code to merge only confirmed equivalents
+"digital marketing - this one is good, let's see what activities","digital marketing - this one is good, let's see what activities",Review: edit clean_code to merge only confirmed equivalents
+digital sales,digital sales,Review: edit clean_code to merge only confirmed equivalents
+event management,event management,Review: edit clean_code to merge only confirmed equivalents
+events marketing,events marketing,Review: edit clean_code to merge only confirmed equivalents
+experience building,experience building,Review: edit clean_code to merge only confirmed equivalents
+funding,funding,Review: edit clean_code to merge only confirmed equivalents
+grants,grants,Review: edit clean_code to merge only confirmed equivalents
+industry outreach,industry outreach,Review: edit clean_code to merge only confirmed equivalents
+industry relations,industry relations,Review: edit clean_code to merge only confirmed equivalents
+industry shows,industry shows,Review: edit clean_code to merge only confirmed equivalents
+internal communication,internal communication,Review: edit clean_code to merge only confirmed equivalents
+leadershi,leadershi,Review: edit clean_code to merge only confirmed equivalents
+leadership - might be interesting to see what types of stuff here,leadership - might be interesting to see what types of stuff here,Review: edit clean_code to merge only confirmed equivalents
+leadersihp,leadersihp,Review: edit clean_code to merge only confirmed equivalents
+liason,liason,Review: edit clean_code to merge only confirmed equivalents
+logistical,logistical,Review: edit clean_code to merge only confirmed equivalents
+marketing (I think I will need to unpack marketing at one point though -maybe if there is a more frontline job),marketing (i think i will need to unpack marketing at one point though -maybe if there is a more frontline job),Review: edit clean_code to merge only confirmed equivalents
+"marketing - again same issue, we keep saying marketing","marketing - again same issue, we keep saying marketing",Review: edit clean_code to merge only confirmed equivalents
+marketong material,marketong material,Review: edit clean_code to merge only confirmed equivalents
+markleting,markleting,Review: edit clean_code to merge only confirmed equivalents
+meetings,meetings,Review: edit clean_code to merge only confirmed equivalents
+n/a,n/a,Review: edit clean_code to merge only confirmed equivalents
+new markets,new markets,Review: edit clean_code to merge only confirmed equivalents
+o-ed writing,o-ed writing,Review: edit clean_code to merge only confirmed equivalents
+online content,online content,Review: edit clean_code to merge only confirmed equivalents
+photo production,photo production,Review: edit clean_code to merge only confirmed equivalents
+public relations,public relations,Review: edit clean_code to merge only confirmed equivalents
+relationship,relationship,Review: edit clean_code to merge only confirmed equivalents
+represntation,represntation,Review: edit clean_code to merge only confirmed equivalents
+"research - I guess with all the codes, it would be interesting to see what the yare doing","research - i guess with all the codes, it would be interesting to see what the yare doing",Review: edit clean_code to merge only confirmed equivalents
+sakes,sakes,Review: edit clean_code to merge only confirmed equivalents
+sales - mice,sales - mice,Review: edit clean_code to merge only confirmed equivalents
+sales convention,sales convention,Review: edit clean_code to merge only confirmed equivalents
+sales mice,sales mice,Review: edit clean_code to merge only confirmed equivalents
+strategy - it might be interesting to see what here as well.,strategy - it might be interesting to see what here as well.,Review: edit clean_code to merge only confirmed equivalents
+stratey,stratey,Review: edit clean_code to merge only confirmed equivalents
+stratgy,stratgy,Review: edit clean_code to merge only confirmed equivalents
+tailored messaging,tailored messaging,Review: edit clean_code to merge only confirmed equivalents
+trade shows,trade shows,Review: edit clean_code to merge only confirmed equivalents
+video production,video production,Review: edit clean_code to merge only confirmed equivalents
+website management,website management,Review: edit clean_code to merge only confirmed equivalents
